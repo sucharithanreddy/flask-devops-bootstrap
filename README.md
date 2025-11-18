@@ -10,16 +10,10 @@ Build the Docker Image
 Run the container:
    docker run -p 5000:5000 flask-devops-app
 
-Open in browser:
-   http://localhost:5000
 
-Health Check:
-  http://localhost:5000/health
+# Expected Output
 
-
-Expected Output:
-
-http://127.0.0.1:5000/
+Root Endpoint[http://127.0.0.1:5000/]
 
 {
   "description": "This is a simple Flask service running inside a Docker container.",
@@ -27,7 +21,7 @@ http://127.0.0.1:5000/
   "status": "success"
 }
 
-http://127.0.0.1:5000/health
+Health Endpoint[http://127.0.0.1:5000/health]
 
 {
   "service": "flask-devops-bootstrap",
